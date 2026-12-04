@@ -1,5 +1,7 @@
 # GameDayGlow
 
+> Retired 2026-12-04: the team waves now run in [lights-hub](https://github.com/m3tzg3r/lights-hub) (lights.home on the k3s cluster), which ported `gdg_wave` and the three schedule checks. The Pi 4 cron lines are commented out.
+
 Automatically sets Govee lights to team colors on game days for the Colorado Avalanche, Denver Broncos, and Denver Nuggets. Runs as a cron job, checks if the team is playing today, and if so lights the panel in team colors for a set period of time.
 
 ## Versions
